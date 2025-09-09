@@ -1,0 +1,56 @@
+/* tag de comentario */
+/* podemos selecionar uma tag pelo nome, pelo id (indentificador unico ou pela classe) */
+body{
+    /* autera a cor do fundo do site */
+    background-color: blue;
+    /* insere uma imagem no fundo do site */
+    background-image:https://uploads.folhabv.com.br/2024/03/690b3e19-7364-43c0-943b-07c735b86da7.jpeg ;
+/*     faz com que a imagem  nao repita */
+ background-repeat=repeat:no repeat;
+  /* faz com que a imagem cubra todo o espaço do site */}
+
+p{
+    color: blue;
+}
+#paragrafo{
+    color: black;
+}
+/* sempre que chamamos uma tag pela classe,adicionamos o sinal de "." no inicio */
+.titulo {
+/* adiciona um sublinhado ao texto  */
+text-decoration: underline;
+  /* altera o tamanho da fonte medidas em (px,rem) */
+   font-size: 32P1.6rem;
+   /* selecionar a familia da fonte */
+   font-family: arial,helvetica,sans-serif;
+   /* altera o nivel de negrito da fonte  */
+   font-variant:400;
+
+}
+
+img{
+    /* altera a autura da imagem */
+    height: 100% ;
+    /* altera a largura da imagem  */
+    width: 100%;  
+
+}
+ul{
+    /* altera o estilo da lisata */
+    list-style: none;
+    display: flex;
+    li{
+    padding: 10px;
+    /* altera o arredondiamento interno */
+    border-radius:10px ;
+    /* altera a cor do fundo */
+    background-color: brown (39, 130, 39);
+    /* ceia um espaçamento entre intens */
+    gap: 10%;
+
+    }
+}
+
+
+
+
